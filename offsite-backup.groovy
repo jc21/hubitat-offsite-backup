@@ -13,7 +13,7 @@
 definition(
     name: "Offsite Backup",
     namespace: "offsitebackup",
-    author: "jcurnow",
+    author: "Jamie Curnow",
     description: "Periodic full hub backup pushed to a Git repo and/or an HTTP endpoint.",
     category: "Utility",
     iconUrl: "", iconX2Url: "", iconX3Url: "",
