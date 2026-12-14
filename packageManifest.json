@@ -1,17 +1,17 @@
 {
   "packageName": "Offsite Backup",
-  "author": "jc21",
+  "author": "Jamie Curnow",
   "version": "1.0.0",
   "minimumHEVersion": "2.3.0",
   "dateReleased": "2026-12-14",
-  "documentationLink": "https://github.com/jc21/hubitat-git-backup",
+  "documentationLink": "https://github.com/jc21/hubitat-offsite-backup",
   "releaseNotes": "Initial release.",
   "apps": [
     {
       "id": "e6a9ef88-1002-44db-a8ef-2f60baaa3a65",
       "name": "Offsite Backup",
       "namespace": "offsitebackup",
-      "location": "https://raw.githubusercontent.com/jc21/hubitat-git-backup/master/offsite-backup.groovy",
+      "location": "https://raw.githubusercontent.com/jc21/hubitat-offsite-backup/main/offsite-backup.groovy",
       "required": true,
       "oauth": false,
       "primary": true
